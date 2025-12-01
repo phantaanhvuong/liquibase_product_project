@@ -1,0 +1,4 @@
+databaseChangeLog:
+  - include:
+      file: db/001_create_product_table.yaml
+
